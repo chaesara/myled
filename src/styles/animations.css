@@ -1,0 +1,43 @@
+@keyframes pageEnter {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 8px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.page-enter {
+  animation: pageEnter 220ms var(--ease-liquid) both;
+}
+
+/* Lightweight GPU-friendly aurora background (no expensive CSS blur filters) */
+.ambient-bg {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+  background:
+    radial-gradient(circle at 12% 10%, rgba(168, 85, 247, 0.28) 0%, transparent 45%),
+    radial-gradient(circle at 88% 32%, rgba(34, 211, 238, 0.22) 0%, transparent 46%),
+    radial-gradient(circle at 30% 92%, rgba(57, 255, 20, 0.14) 0%, transparent 44%),
+    radial-gradient(circle at 50% 0%, #111530 0%, var(--bg-deep) 68%);
+}
+
+.ambient-bg__grid {
+  position: absolute;
+  inset: 0;
+  background-image: linear-gradient(rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+  background-size: 38px 38px;
+  opacity: 0.65;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .page-enter {
+    animation: none;
+  }
+}
