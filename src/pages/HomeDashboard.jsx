@@ -46,7 +46,7 @@ export function HomeDashboard({
       <header className="page-header">
         <div>
           <h1 className="page-title">CSR LED</h1>
-          <p className="page-subtitle">Futuristic Liquid Glass Display Studio</p>
+          <p className="page-subtitle">Koi wo Kataru Shijin ni Narenakute</p>
         </div>
 
         <div className="glass-badge" title={pwa.isOnline ? 'Offline cache active' : 'Running offline'}>
