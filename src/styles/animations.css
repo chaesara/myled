@@ -13,13 +13,16 @@
   animation: pageEnter 220ms var(--ease-liquid) both;
 }
 
-/* Lightweight GPU-friendly aurora background (no expensive CSS blur filters) */
+/* Lightweight GPU-friendly aurora background (promoted to own static layer for smooth mobile scroll) */
 .ambient-bg {
   position: fixed;
   inset: 0;
   z-index: 0;
   overflow: hidden;
   pointer-events: none;
+  contain: strict;
+  transform: translateZ(0);
+  will-change: transform;
   background:
     radial-gradient(circle at 12% 10%, rgba(168, 85, 247, 0.28) 0%, transparent 45%),
     radial-gradient(circle at 88% 32%, rgba(34, 211, 238, 0.22) 0%, transparent 46%),

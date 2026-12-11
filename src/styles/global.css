@@ -10,14 +10,14 @@ body {
   margin: 0;
   padding: 0;
   width: 100%;
-  min-height: 100%;
-  overflow-x: hidden;
+  overflow-x: clip;
   background-color: var(--bg-deep);
   color: var(--text-primary);
   font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', 'Segoe UI', Roboto,
     sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+  -webkit-overflow-scrolling: touch;
   overscroll-behavior-y: contain;
 }
 
@@ -25,7 +25,7 @@ body {
   position: relative;
   width: 100%;
   min-height: 100dvh;
-  overflow-x: hidden;
+  overflow-x: clip;
 }
 
 .app-shell {
@@ -33,7 +33,7 @@ body {
   z-index: 1;
   width: 100%;
   min-height: 100dvh;
-  overflow-x: hidden;
+  touch-action: pan-y;
   padding-top: calc(14px + var(--safe-top));
   padding-bottom: calc(104px + var(--safe-bottom));
   padding-left: calc(12px + var(--safe-left));
