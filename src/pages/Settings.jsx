@@ -208,10 +208,10 @@ export function Settings({
         >
           <strong style={{ color: '#ffffff' }}>Install on iPhone (Safari):</strong>
           <ol style={{ margin: '6px 0 0', paddingLeft: '18px' }}>
-            <li>Open LED Banner in Safari on your iPhone.</li>
+            <li>Open CSR LED in Safari on your iPhone.</li>
             <li>Tap the Share icon at the bottom of Safari.</li>
             <li>Scroll down and tap <strong>Add to Home Screen</strong>.</li>
-            <li>Launch LED Banner from your Home Screen for edge-to-edge offline fullscreen use.</li>
+            <li>Launch CSR LED from your Home Screen for edge-to-edge offline fullscreen use.</li>
           </ol>
         </div>
       </GlassCard>

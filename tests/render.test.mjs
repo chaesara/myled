@@ -24,7 +24,7 @@ test('all 5 pages and root App render cleanly with zero runtime errors', async (
     const { DEFAULT_SETTINGS } = await vite.ssrLoadModule('/src/storage/settingsStorage.js');
 
     const appHtml = renderToStaticMarkup(React.createElement(App));
-    assert.match(appHtml, /LED Banner/);
+    assert.match(appHtml, /CSR LED/);
     assert.match(appHtml, /Create LED Banner/);
     assert.match(appHtml, /My Banners/);
 

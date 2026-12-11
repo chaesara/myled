@@ -45,7 +45,7 @@ export function HomeDashboard({
       {/* Header */}
       <header className="page-header">
         <div>
-          <h1 className="page-title">LED Banner</h1>
+          <h1 className="page-title">CSR LED</h1>
           <p className="page-subtitle">Futuristic Liquid Glass Display Studio</p>
         </div>
 
